@@ -1,4 +1,4 @@
-
+## A definition from *The Open Definition*
 >Open data and content can be freely 
 >used, 
 >modified, 
