@@ -1,18 +1,16 @@
-## A definition from *The Open Definition*
->Open data and content can be freely 
->used, 
->modified, 
->and shared 
+## A definition from **The Open Definition**
+>Open data and content can be freely
+>used,
+>modified,
+>and shared
 >by anyone for any purpose
 
-(Reference <a name="myfootnote1">1</a>)
+<a name="myfootnote1">Reference 1</a>
 
 <sup>[1](#myfootnote1)</sup> https://opendefinition.org/
 
 
-
-
->Public. Consistent with OMB’s Open Government Directive, agencies must adopt a presumption in favor of openness to the extent permitted by law and subject to privacy, confidentiality, security, or other valid restrictions.
+>**Public**. Consistent with OMB’s Open Government Directive, agencies must adopt a presumption in favor of openness to the extent permitted by law and subject to privacy, confidentiality, security, or other valid restrictions.
 
 >Accessible. Open data are made available in convenient, modifiable, and open formats that can be retrieved, downloaded, indexed, and searched. Formats should be machine-readable (i.e., data are reasonably structured to allow automated processing). Open data structures do not discriminate against any person or group of persons and should be made available to the widest range of users for the widest range of purposes, often by providing the data in multiple formats for consumption. To the extent permitted by law, these formats should be non-proprietary, publicly available, and no restrictions should be placed upon their use.
 
@@ -25,3 +23,10 @@
 >Timely. Open data are made available as quickly as necessary to preserve the value of the data. Frequency of release should account for key audiences and downstream needs.
 
 >Managed Post-Release. A point of contact must be designated to assist with data use and to respond to complaints about adherence to these open data requirements.
+
+
+<a name="myfootnote1">Reference 1</a>
+
+<sup>[1](#myfootnote1)</sup> https://opendefinition.org/
+
+https://project-open-data.cio.gov/principles/
